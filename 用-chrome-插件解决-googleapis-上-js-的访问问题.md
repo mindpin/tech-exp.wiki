@@ -57,7 +57,7 @@ http://stackoverflow.com/questions/12065029/chrome-redirect-extension
 
 第一个文件是 manifest.json
 
-```
+```js
 {
   "manifest_version": 2,
   "name": "dribbble jquery fix",
@@ -82,7 +82,7 @@ http://stackoverflow.com/questions/12065029/chrome-redirect-extension
 
 第二个文件是 background.js
 
-```
+```js
 chrome.webRequest.onBeforeRequest.addListener(
   function(details) {
     return {
